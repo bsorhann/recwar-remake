@@ -2,7 +2,7 @@
 
 A modernized remake of **RecWar (Recreational Warfare)**, the 2002 top-down vehicle shooter by **Willem Janssen**, built in Godot 4.4.
 
-![Deathmatch on Oases](docs/images/deathmatch.png)
+![RecWar Remake](docs/images/deathmatch.png)
 
 Physics, weapon values and bot behaviour are based on a study of the original `RecWar.exe`, to stay as close to it as possible.
 
@@ -31,23 +31,24 @@ Windows may warn about an unknown publisher because the file is not signed: choo
 
 ## Screenshots
 
-| Fighting over the river | Concrete walls on Atrium |
-|---|---|
-| ![Castle Islands](docs/images/river-fight.png) | ![Atrium](docs/images/concrete-walls.png) |
+<p>
+  <img src="docs/images/river-fight.png" alt="Tanks fighting in a river between two bridges" width="49%">
+  <img src="docs/images/concrete-walls.png" alt="Explosions behind concrete walls" width="49%">
+</p>
+<p>
+  <img src="docs/images/bunker.png" alt="Bunker next to the water" width="49%">
+  <img src="docs/images/four-teams.png" alt="Four teams fighting for a cow" width="49%">
+</p>
+<p>
+  <img src="docs/images/capture-the-cow.png" alt="Capture The Cow" width="49%">
+  <img src="docs/images/splitscreen.png" alt="Splitscreen match" width="49%">
+</p>
+<p>
+  <img src="docs/images/scoreboard.png" alt="Scoreboard" width="49%">
+  <img src="docs/images/map-editor.png" alt="Map editor" width="49%">
+</p>
 
-| Bunker by the water on Delta | BFG in a four team cow hunt |
-|---|---|
-| ![Delta](docs/images/bunker.png) | ![Castle Islands with four teams](docs/images/four-teams.png) |
-
-| Capture The Cow | Splitscreen |
-|---|---|
-| ![Capture The Cow](docs/images/capture-the-cow.png) | ![Splitscreen](docs/images/splitscreen.png) |
-
-| Scoreboard in Team War | Map editor |
-|---|---|
-| ![Scoreboard](docs/images/scoreboard.png) | ![Map editor](docs/images/map-editor.png) |
-
-![Main menu](docs/images/menu.png)
+<img src="docs/images/menu.png" alt="Main menu">
 
 ## Default controls
 
