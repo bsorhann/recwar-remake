@@ -2,11 +2,13 @@
 
 A modernized remake of **RecWar (Recreational Warfare)**, the 2002 top-down vehicle shooter by **Willem Janssen**, built in Godot 4.4.
 
+![Deathmatch on Oases](docs/images/deathmatch.png)
+
 Physics, weapon values and bot behaviour are based on a study of the original `RecWar.exe`, to stay as close to it as possible.
 
 ## Play
 
-Download `RecWar.exe` from **Releases** and run it (Windows 10/11, 64-bit). There is nothing to install. The first start takes a few seconds longer because the game prepares its graphics.
+Download the zip file from [Releases](https://github.com/bsorhann/recwar-remake/releases/latest), extract it and run `RecWar.exe` (Windows 10/11, 64-bit). There is nothing to install. The first start takes a few seconds longer because the game prepares its graphics.
 
 Windows may warn about an unknown publisher because the file is not signed: choose **More info > Run anyway**.
 
@@ -26,6 +28,26 @@ Windows may warn about an unknown publisher because the file is not signed: choo
 - Gamepad support with vibration and remappable buttons
 - Built-in map editor with undo, symmetry and test matches
 - Widescreen, fullscreen, view distance, VSync and FPS limit options
+
+## Screenshots
+
+| Fighting over the river | Concrete walls on Atrium |
+|---|---|
+| ![Castle Islands](docs/images/river-fight.png) | ![Atrium](docs/images/concrete-walls.png) |
+
+| Bunker by the water on Delta | BFG in a four team cow hunt |
+|---|---|
+| ![Delta](docs/images/bunker.png) | ![Castle Islands with four teams](docs/images/four-teams.png) |
+
+| Capture The Cow | Splitscreen |
+|---|---|
+| ![Capture The Cow](docs/images/capture-the-cow.png) | ![Splitscreen](docs/images/splitscreen.png) |
+
+| Scoreboard in Team War | Map editor |
+|---|---|
+| ![Scoreboard](docs/images/scoreboard.png) | ![Map editor](docs/images/map-editor.png) |
+
+![Main menu](docs/images/menu.png)
 
 ## Default controls
 
