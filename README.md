@@ -2,7 +2,7 @@
 
 A modernized remake of **RecWar (Recreational Warfare)**, the 2002 top-down vehicle shooter by **Willem Janssen**, built in Godot 4.4.
 
-![RecWar Remake](docs/images/deathmatch.png)
+![RecWar Remake](docs/images/battle.png)
 
 Physics, weapon values and bot behaviour are based on a study of the original `RecWar.exe`, to stay as close to it as possible.
 
@@ -40,7 +40,7 @@ Windows may warn about an unknown publisher because the file is not signed: choo
   <img src="docs/images/four-teams.png" alt="Four teams fighting for a cow" width="49%">
 </p>
 <p>
-  <img src="docs/images/capture-the-cow.png" alt="Capture The Cow" width="49%">
+  <img src="docs/images/desert.png" alt="Deathmatch in the desert" width="49%">
   <img src="docs/images/splitscreen.png" alt="Splitscreen match" width="49%">
 </p>
 <p>
